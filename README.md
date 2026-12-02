@@ -1,28 +1,33 @@
 # Propeller App
 
-A React application created with Create React App. The repository currently contains the default starter screen and is ready for the project-specific interface to be added.
+A Create React App starter repository. The current version contains the framework's starter interface and development scripts; a project-specific product experience has not yet been added.
 
-## Requirements
+## Current scope
 
-- Node.js and npm
+- React application scaffold
+- Local development server
+- Production build script
+- Starter test command
+
+## Tech stack
+
+React, Create React App, JavaScript, and npm.
 
 ## Run locally
 
-```bash
-npm install
-npm start
-```
+Requires Node.js and npm.
 
-The development server opens at [http://localhost:3000](http://localhost:3000).
+    git clone https://github.com/anayamanik34-art/propeller-app.git
+    cd propeller-app
+    npm install
+    npm start
 
-## Build
+Open [http://localhost:3000](http://localhost:3000). Create a production build with npm run build; run the existing test command with npm test.
 
-```bash
-npm run build
-```
+## Screenshots
 
-## Tests
+No project-specific screenshots are available; the repository currently displays the default starter screen.
 
-```bash
-npm test
-```
+## Business value
+
+This repository demonstrates a clean starting point for a React application and its standard local development/build workflow. It is an early scaffold rather than a completed product, so no user or business outcomes are claimed.
